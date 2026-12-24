@@ -1,10 +1,11 @@
 {
   "liturgia": {
-    "data": "Atualizado em 24/12/2026",
-    "tempo": "Advento",
-    "titulo": "O Magnificat de Maria",
+    "data": "24/12/2026",
+    "tempo": "Branco",
+    "titulo": "Natal do Senhor (Missa da Noite)",
     "versiculo": "\"O Poderoso fez em mim maravilhas, e Santo é o seu nome.\"",
-    "evangelho": "Lc 1,46-56"
+    "evangelho": "Evangelho: Lc 2, 1-14",
+    "frase": "\"Aconteceu que naqueles dias, César Augusto publicou um decreto, ordenando o recenseamento de toda a terra.\""
   },
   "homilias": [
     {
