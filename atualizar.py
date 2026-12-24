@@ -35,6 +35,48 @@ CANAIS = [
     }
 ]
 
+def atualizar_liturgia(dados):
+    hoje = datetime.now()
+    url = f"https://liturgia.up.railway.app/v2/?dia={hoje.day}&mes={hoje.month}&ano={hoje.year}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            lit = json.loads(resp.read().decode("utf-8"))
+
+        # Garante que o dicionário liturgia existe
+        lit_atual = dados.setdefault("liturgia", {})
+
+        # Atualiza data
+        lit_atual["data"] = lit.get("data") or f"Atualizado em {hoje.strftime('%d/%m/%Y')}"
+
+        # Atualiza título da celebração / liturgia do dia
+        if lit.get("liturgia"):
+            lit_atual["titulo"] = lit["liturgia"]
+
+        # Atualiza selo de tempo/cor litúrgica
+        if lit.get("cor"):
+            lit_atual["tempo"] = lit["cor"]
+
+        # Atualiza Evangelho (referência e frase curta)
+        evangelhos = lit.get("leituras", {}).get("evangelho", [])
+        if evangelhos:
+            ev = evangelhos[0]
+            ref = ev.get("referencia", "")
+            texto = ev.get("texto", "").strip()
+            if ref:
+                lit_atual["evangelho"] = f"Evangelho: {ref}"
+            if texto:
+                # Pega a primeira frase ou primeiros 110 caracteres
+                frase = texto.split(".")[0].strip()
+                if len(frase) > 110:
+                    frase = frase[:107].rstrip() + "..."
+                lit_atual["frase"] = f'"{frase}."'
+
+        print(f"OK Liturgia: {lit_atual.get('titulo')} | {lit_atual.get('evangelho')}")
+    except Exception as e:
+        print(f"Erro ao atualizar liturgia: {e}")
+        dados.setdefault("liturgia", {})["data"] = f"Atualizado em {hoje.strftime('%d/%m/%Y')}"
+
 def descobrir_channel_id(url_canal):
     req = urllib.request.Request(
         url_canal,
@@ -66,11 +108,9 @@ def buscar_ultimo_video(channel_id, palavras_chave):
     if not entries:
         return None
 
-    # Procura o vídeo mais recente que contenha uma das palavras-chave no título
     for entry in entries:
         title = entry.find("atom:title", ns).text or ""
-        title_lower = title.lower()
-        if any(p.lower() in title_lower for p in palavras_chave):
+        if any(p.lower() in title.lower() for p in palavras_chave):
             video_id = entry.find("yt:videoId", ns).text
             return {
                 "title": title,
@@ -78,7 +118,6 @@ def buscar_ultimo_video(channel_id, palavras_chave):
                 "thumb": f"https://img.youtube.com/vi/{video_id}/hqdefault.jpg"
             }
 
-    # Se nenhum bater com a palavra-chave, pega o último vídeo postado
     entry = entries[0]
     video_id = entry.find("yt:videoId", ns).text
     title = entry.find("atom:title", ns).text or ""
@@ -92,9 +131,10 @@ def main():
     with open("homilias.json", "r", encoding="utf-8") as f:
         dados = json.load(f)
 
-    hoje = datetime.now().strftime("%d/%m/%Y")
-    dados["liturgia"]["data"] = f"Atualizado em {hoje}"
+    # 1. Atualiza o card inicial com a Liturgia Diária
+    atualizar_liturgia(dados)
 
+    # 2. Atualiza os vídeos dos 3 canais
     novas = []
     for canal in CANAIS:
         try:
@@ -127,11 +167,10 @@ def main():
 
     if novas:
         dados["homilias"] = novas
-        with open("homilias.json", "w", encoding="utf-8") as f:
-            json.dump(dados, f, ensure_ascii=False, indent=2)
-        print("homilias.json atualizado com sucesso!")
-    else:
-        print("Nenhum vídeo novo encontrado.")
+
+    with open("homilias.json", "w", encoding="utf-8") as f:
+        json.dump(dados, f, ensure_ascii=False, indent=2)
+    print("homilias.json atualizado com sucesso!")
 
 if __name__ == "__main__":
     main()
