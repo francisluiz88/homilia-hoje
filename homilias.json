@@ -1,0 +1,59 @@
+{
+  "liturgia": {
+    "data": "Terça-feira, 22 de dezembro de 2026",
+    "tempo": "Advento",
+    "titulo": "O Magnificat de Maria",
+    "versiculo": "\"O Poderoso fez em mim maravilhas, e Santo é o seu nome.\"",
+    "evangelho": "Lc 1,46-56"
+  },
+  "homilias": [
+    {
+      "id": 1,
+      "p": "Pe. Mário Sartori",
+      "i": "MS",
+      "c": "YouTube • Padre Mario Sartori",
+      "pl": "youtube",
+      "fl": "YouTube • Vídeo",
+      "d": "05:35",
+      "ti": "Homilia Diária | Terça-feira - 4ª Semana do Advento - (Lc 1,46-56)",
+      "am": 142,
+      "lk": 0,
+      "it": 38,
+      "fw": 1,
+      "url": "https://youtu.be/6QA64ymE3Lg",
+      "thumb": "https://img.youtube.com/vi/6QA64ymE3Lg/hqdefault.jpg"
+    },
+    {
+      "id": 2,
+      "p": "Frei Gilson",
+      "i": "FG",
+      "c": "YouTube • Frei Gilson / Som do Monte - OFICIAL",
+      "pl": "youtube",
+      "fl": "YouTube • Vídeo",
+      "d": "06:57",
+      "ti": "Os orgulhosos e cheios de si | (Lucas 1, 46 56) #2932 | Meditação da Palavra",
+      "am": 98,
+      "lk": 0,
+      "it": 27,
+      "fw": 0,
+      "url": "https://youtu.be/SFE9te9rtHc",
+      "thumb": "https://img.youtube.com/vi/SFE9te9rtHc/hqdefault.jpg"
+    },
+    {
+      "id": 3,
+      "p": "Instituto Hesed",
+      "i": "IH",
+      "c": "YouTube • Ir Kelly Patricia OFICIAL / Instituto Hesed",
+      "pl": "youtube",
+      "fl": "YouTube • Vídeo",
+      "d": "12:30",
+      "ti": "Irmã Maria Raquel | O louvor que abre portas (Lc 1,46-56) Palavra de Deus | 22/12",
+      "am": 64,
+      "lk": 0,
+      "it": 19,
+      "fw": 0,
+      "url": "https://youtu.be/o1XMsIXwxpc",
+      "thumb": "https://img.youtube.com/vi/o1XMsIXwxpc/hqdefault.jpg"
+    }
+  ]
+}

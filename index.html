@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Homilia Hoje (HH)</title>
+<style>
+:root{--bg:#F8F9FA;--sf:#fff;--p:#1B365D;--pl:#274C82;--a:#C59B27;--as:#FDF8E7;--bs:#EEF4FB;--bt:#1B4B7A;--ps:#F3EEF8;--pm:#5E3582;--pb:#D9CBE8;--hb:#FBF9F2;--hbr:#E8DFC5;--hg:#1E6B63;--v:#2E7D32;--t:#1F2937;--m:#6B7280;--b:#E5E7EB}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#E5E7EB;color:var(--t);display:flex;justify-content:center;min-height:100vh}
+.app{width:100%;max-width:440px;background:var(--bg);min-height:100vh;display:flex;flex-direction:column;position:relative;box-shadow:0 0 24px rgba(0,0,0,.12)}
+header{position:sticky;top:0;z-index:20;background:var(--p);color:#fff;padding:12px 16px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#D9AF3C,#A67F1B);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;letter-spacing:-1px;color:var(--p);position:relative}
+.logo::after{content:"✝";position:absolute;font-size:8px;top:2px;right:3px;color:var(--p)}
+.brand h1{font-size:17px;line-height:1.1}.brand span{font-size:11px;color:#D8E2F0;display:block}
+.ibtn{background:rgba(255,255,255,.12);border:none;color:#fff;width:36px;height:36px;border-radius:50%;font-size:17px;cursor:pointer}
+main{flex:1;padding:14px 14px 86px}.tab{display:none}.tab.active{display:block}
+.lit{background:linear-gradient(135deg,var(--p),var(--pl));color:#fff;border-radius:16px;padding:16px;margin-bottom:14px;position:relative;overflow:hidden}
+.lit::before{content:"HH";position:absolute;right:-8px;bottom:-18px;font-size:72px;font-weight:900;color:rgba(255,255,255,.06);pointer-events:none}
+.lit-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:12px}
+.badge{background:var(--a);color:var(--p);font-weight:700;padding:3px 9px;border-radius:20px;font-size:11px}
+.lit h2{font-size:18px;margin-bottom:4px}
+.pill{display:inline-flex;align-items:center;gap:6px;margin-top:8px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);color:#fff;padding:6px 12px;border-radius:10px;font-size:13px;font-weight:600;cursor:pointer}
+.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;margin-bottom:6px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}
+.chip{border:1px solid var(--b);background:#fff;color:var(--t);padding:7px 14px;border-radius:20px;font-size:13px;font-weight:600;white-space:nowrap;cursor:pointer}
+.chip.active{background:var(--p);color:#fff;border-color:var(--p)}
+.card{background:#fff;border-radius:16px;border:1px solid var(--b);margin-bottom:14px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.ch{padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pi{display:flex;align-items:center;gap:10px}
+.av{width:40px;height:40px;border-radius:50%;background:var(--p);color:var(--a);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;border:2px solid var(--a);flex-shrink:0}
+.pn{font-size:14px;font-weight:700;color:var(--p)}.pm{font-size:11px;color:var(--m)}
+.fbtn{border:1px solid var(--a);background:var(--as);color:#8A6A10;padding:5px 11px;border-radius:16px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}
+.fbtn.on{background:var(--p);border-color:var(--p);color:#fff}
+.th{position:relative;aspect-ratio:16/9;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;cursor:pointer;padding:14px;text-align:center;background:#000;overflow:hidden}
+.th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.82}
+.th::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.15),rgba(15,23,42,.55))}
+.th.playing::after{display:none}
+.th>*{position:relative;z-index:2}
+.th iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:5}
+.play{width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.94);color:var(--p);display:flex;align-items:center;justify-content:center;font-size:22px;padding-left:4px;margin-bottom:6px;box-shadow:0 4px 12px rgba(0,0,0,.35)}
+.ptag{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.72);padding:4px 9px;border-radius:8px;font-size:11px;font-weight:600}
+.dtag{position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,.78);padding:3px 7px;border-radius:6px;font-size:11px;font-weight:600}
+.cb{padding:12px 14px}.title{font-size:15px;font-weight:700;line-height:1.35;margin-bottom:6px}
+.ver{display:flex;justify-content:space-between;font-size:11px;color:var(--v);font-weight:600;margin-bottom:10px}
+.ver span:last-child{color:var(--m);font-weight:400;font-size:10.5px}
+.obtn{display:block;width:100%;background:var(--p);color:#fff;border:none;border-radius:10px;padding:10px;font-size:13px;font-weight:600;cursor:pointer;text-decoration:none;text-align:center}
+.acts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:10px 12px 12px;border-top:1px solid var(--b);background:#FAFAFA}
+.abtn{border-radius:10px;padding:9px 4px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11.5px;font-weight:700;cursor:pointer}
+.abtn .em{font-size:16px}
+.bam{background:var(--as);border:1px solid #EAD89E;color:#8A6A10}.bam.on{background:#F6E6B4;border-color:var(--a);color:#6B5005}
+.bin{background:var(--bs);border:1px solid #C8DCF2;color:var(--bt)}
+.bme{background:var(--ps);border:1px solid var(--pb);color:var(--pm)}
+.st{font-size:16px;font-weight:700;color:var(--p);margin-bottom:10px}
+.sbox{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--b);font-size:14px;margin-bottom:12px}
+.box{background:#fff;border:1px solid var(--b);border-radius:14px;padding:16px;margin-bottom:12px}.box p{font-size:13px;color:var(--m);line-height:1.5;margin-top:6px}
+.status{font-size:11px;color:var(--m);text-align:center;margin-bottom:10px}
+nav{position:fixed;bottom:0;width:100%;max-width:440px;background:#fff;border-top:1px solid var(--b);display:grid;grid-template-columns:repeat(4,1fr);padding:8px 0 10px;z-index:20}
+.ni{border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:600;color:var(--m);cursor:pointer}
+.ni.active{color:var(--p)}.ni .ic{font-size:18px}
+.mb{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center;z-index:50}.mb.open{display:flex}
+.md{background:#fff;width:100%;max-width:440px;max-height:92vh;overflow-y:auto;border-radius:22px 22px 0 0;padding:20px 18px 26px}
+.md h3{color:var(--pm);font-size:18px;margin-bottom:2px}.sub{font-size:12.5px;color:var(--m);margin-bottom:14px}
+.hp{background:var(--hb);border:1.5px solid var(--hbr);border-radius:14px;padding:14px;margin-bottom:16px}
+.hpt{font-size:14.5px;font-weight:700;color:#8A6A10;margin-bottom:6px}.hpx{font-size:12.5px;color:#374151;line-height:1.48;margin-bottom:12px}
+.hp1{display:block;width:100%;background:var(--hg);color:#fff;text-decoration:none;text-align:center;padding:11px;border-radius:10px;font-size:13.5px;font-weight:700;margin-bottom:8px}
+.hp1 small{display:block;font-size:11px;font-weight:400;opacity:.92;margin-top:2px}
+.hp2{display:block;width:100%;background:#fff;color:var(--hg);border:1px solid #C8DDD9;text-decoration:none;text-align:center;padding:9px;border-radius:10px;font-size:12.5px;font-weight:600;margin-bottom:8px}
+.hpn{font-size:11px;color:var(--m);text-align:center;line-height:1.4}
+.div{display:flex;align-items:center;gap:8px;margin:14px 0 12px;color:var(--m);font-size:10.5px;font-weight:700;text-transform:uppercase}.div::before,.div::after{content:"";flex:1;height:1px;background:var(--b)}
+.rt{font-size:14px;font-weight:700;color:var(--p);margin-bottom:4px}.rs{font-size:12px;color:var(--m);margin-bottom:10px;line-height:1.45}
+.lg{background:#F4F6F9;border:1px solid #DCE3EC;border-radius:10px;padding:9px 11px;font-size:11px;color:#475569;line-height:1.45;margin-bottom:12px}
+.opt{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--b);border-radius:10px;margin-bottom:8px;font-size:13px;cursor:pointer}
+.md textarea{width:100%;border:1px solid var(--b);border-radius:10px;padding:10px;font-size:13px;margin:4px 0 12px;resize:none;font-family:inherit}
+.ma{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bc{background:#F3F4F6;color:var(--t);border:none;padding:11px;border-radius:10px;font-weight:600;cursor:pointer}
+.bs{background:var(--pm);color:#fff;border:none;padding:11px;border-radius:10px;font-weight:600;cursor:pointer}
+.toast{position:fixed;top:72px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;padding:10px 16px;border-radius:24px;font-size:12.5px;font-weight:600;z-index:60;opacity:0;pointer-events:none;transition:opacity .25s;max-width:90%;text-align:center}.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+  <div class="brand"><div class="logo">HH</div><div><h1>Homilia Hoje</h1><span>O hoje é hoje • Evangelho Vivo</span></div></div>
+  <button class="ibtn" onclick="sw('buscar')">🔍</button>
+</header>
+<div class="toast" id="toast"></div>
+<main>
+  <section id="tab-hoje" class="tab active">
+    <div class="lit">
+      <div class="lit-top"><span id="lit-data">Terça-feira, 22 de dezembro de 2026</span><span class="badge" id="lit-tempo">Advento</span></div>
+      <h2 id="lit-titulo">O Magnificat de Maria</h2>
+      <p id="lit-vers" style="font-size:13px;color:#E2E8F0">"O Poderoso fez em mim maravilhas, e Santo é o seu nome."</p>
+      <button class="pill" id="lit-ev" onclick="msg('Filtrando homilias do Evangelho do dia')">📖 Evangelho: Lc 1,46-56</button>
+    </div>
+    <div class="filters">
+      <button class="chip active" onclick="flt('all',this)">Todas</button>
+      <button class="chip" onclick="flt('youtube',this)">YouTube</button>
+      <button class="chip" onclick="flt('instagram',this)">Instagram</button>
+      <button class="chip" onclick="flt('facebook',this)">Facebook</button>
+      <button class="chip" onclick="flt('texto',this)">Texto</button>
+    </div>
+    <div class="status" id="status-msg">Carregando homilias...</div>
+    <div id="feed"></div>
+  </section>
+  <section id="tab-buscar" class="tab">
+    <h2 class="st">Buscar no Arquivo</h2>
+    <input type="text" class="sbox" id="search-input" oninput="buscarTexto(this.value)" placeholder="Ex: Pe. Mário Sartori, Frei Gilson, Instituto Hesed...">
+    <div id="search-results"></div>
+  </section>
+  <section id="tab-seguindo" class="tab">
+    <h2 class="st">Canais e padres que você segue</h2>
+    <div id="flist"></div>
+  </section>
+  <section id="tab-enviar" class="tab">
+    <h2 class="st">Enviar Homilia (Fase 2)</h2>
+    <div class="box"><strong>🛡️ Área para Padres e Credenciados</strong><p>Nesta etapa, os dados já ficam separados no arquivo <strong>homilias.json</strong>. Em breve, um robô automático poderá atualizar esse arquivo diariamente.</p></div>
+  </section>
+</main>
+<nav>
+  <button class="ni active" data-t="hoje" onclick="sw('hoje')"><span class="ic">🏠</span><span>Hoje</span></button>
+  <button class="ni" data-t="buscar" onclick="sw('buscar')"><span class="ic">🔍</span><span>Buscar</span></button>
+  <button class="ni" data-t="seguindo" onclick="sw('seguindo')"><span class="ic">🙏</span><span>Seguindo</span></button>
+  <button class="ni" data-t="enviar" onclick="sw('enviar')"><span class="ic">➕</span><span>Enviar</span></button>
+</nav>
+</div>
+<div class="mb" id="mm">
+<div class="md">
+  <h3>✝️ Misericórdia</h3>
+  <p class="sub">Acolhimento, escuta e cuidado com a comunidade</p>
+  <div class="hp">
+    <div class="hpt">🤝 Precisa de conversa ou apoio?</div>
+    <p class="hpx">Se o dia está difícil, o coração está pesado ou você precisa de alguém para conversar com carinho, respeito e sem julgamentos, <strong>você não está sozinho. Queremos te ouvir — entre em contato agora.</strong></p>
+    <a href="tel:188" class="hp1">📞 Conversar no CVV • Ligar 188<small>Atendimento gratuito, sigiloso e fraterno 24h</small></a>
+    <a href="https://www.cvv.org.br/chat/" target="_blank" class="hp2">💬 Chat online (cvv.org.br)</a>
+    <p class="hpn">Para atendimento médico ou orientação de saúde, busque a unidade de saúde mais próxima ou SAMU 192.</p>
+  </div>
+  <div class="div">ou relatar problema com o link</div>
+  <div class="rt">🛡️ Zelar pela credibilidade da homilia</div>
+  <p class="rs">Para evitar qualquer perseguição religiosa, os relatos passam por <strong>verificação manual</strong> antes de qualquer alteração.</p>
+  <div class="lg"><strong>⚖️ Transparência e Direitos Autorais:</strong> O <em>Homilia Hoje</em> <strong>não hospeda vídeos ou textos</strong>. Atuamos apenas como diretório e utilizamos o player oficial incorporado do YouTube. Todo o conteúdo é de responsabilidade exclusiva de seus idealizadores e autores (<strong>Lei nº 9.610/1998</strong> e <strong>Lei nº 12.965/2014</strong>).</div>
+  <label class="opt"><input type="checkbox"> O link não abre / está fora do ar</label>
+  <label class="opt"><input type="checkbox"> Direciona para outro destino diferente do anunciado</label>
+  <label class="opt"><input type="checkbox"> Conteúdo inadequado ou impróprio</label>
+  <textarea rows="2" id="rt" placeholder="Breve comentário (opcional)..."></textarea>
+  <div class="ma"><button class="bc" onclick="cm()">Voltar</button><button class="bs" onclick="sr()">Enviar para verificação</button></div>
+</div>
+</div>
+<script>
+const APP_URL = "https://homiliahoje.netlify.app/";
+const FALLBACK = [
+  {id:1,p:"Pe. Mário Sartori",i:"MS",c:"YouTube • Padre Mario Sartori",pl:"youtube",fl:"YouTube • Vídeo",d:"05:35",ti:"Homilia Diária | Terça-feira - 4ª Semana do Advento - (Lc 1,46-56)",am:142,lk:0,it:38,fw:1,url:"https://youtu.be/6QA64ymE3Lg",thumb:"https://img.youtube.com/vi/6QA64ymE3Lg/hqdefault.jpg"},
+  {id:2,p:"Frei Gilson",i:"FG",c:"YouTube • Frei Gilson / Som do Monte - OFICIAL",pl:"youtube",fl:"YouTube • Vídeo",d:"06:57",ti:"Os orgulhosos e cheios de si | (Lucas 1, 46 56) #2932 | Meditação da Palavra",am:98,lk:0,it:27,fw:0,url:"https://youtu.be/SFE9te9rtHc",thumb:"https://img.youtube.com/vi/SFE9te9rtHc/hqdefault.jpg"},
+  {id:3,p:"Instituto Hesed",i:"IH",c:"YouTube • Ir Kelly Patricia OFICIAL / Instituto Hesed",pl:"youtube",fl:"YouTube • Vídeo",d:"12:30",ti:"Irmã Maria Raquel | O louvor que abre portas (Lc 1,46-56) Palavra de Deus | 22/12",am:64,lk:0,it:19,fw:0,url:"https://youtu.be/o1XMsIXwxpc",thumb:"https://img.youtube.com/vi/o1XMsIXwxpc/hqdefault.jpg"}
+];
+
+let hs = [];
+let cf = 'all';
+
+function getYouTubeId(url){
+  if(!url) return null;
+  const m = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([A-Za-z0-9_-]{11})/);
+  return m ? m[1] : null;
+}
+
+function playVideo(id, el){
+  const h = hs.find(x => x.id === id);
+  if(!h) return;
+  const vid = getYouTubeId(h.url);
+  if(!vid){
+    window.open(h.url, '_blank', 'noopener');
+    return;
+  }
+  el.classList.add('playing');
+  el.onclick = null;
+  el.innerHTML = `<iframe src="https://www.youtube.com/embed/${vid}?autoplay=1&rel=0&playsinline=1" title="${h.ti.replace(/"/g,'&quot;')}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+}
+
+function loadState(){
+  try { return JSON.parse(localStorage.getItem('hh_state_v2') || '{}'); }
+  catch(e){ return {}; }
+}
+function saveState(){
+  const st = {};
+  hs.forEach(h => { st[h.id] = { lk: h.lk, am: h.am, it: h.it, fw: h.fw }; });
+  try { localStorage.setItem('hh_state_v2', JSON.stringify(st)); } catch(e){}
+}
+function applyState(){
+  const st = loadState();
+  hs.forEach(h => {
+    if(st[h.id]){
+      h.lk = st[h.id].lk;
+      h.am = st[h.id].am;
+      h.it = st[h.id].it;
+      h.fw = st[h.id].fw;
+    }
+  });
+}
+
+async function init(){
+  const statusEl = document.getElementById('status-msg');
+  try {
+    const res = await fetch('homilias.json?t=' + Date.now());
+    if(!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    if(data.liturgia){
+      document.getElementById('lit-data').textContent = data.liturgia.data;
+      document.getElementById('lit-tempo').textContent = data.liturgia.tempo;
+      document.getElementById('lit-titulo').textContent = data.liturgia.titulo;
+      document.getElementById('lit-vers').textContent = data.liturgia.versiculo;
+      document.getElementById('lit-ev').textContent = '📖 Evangelho: ' + data.liturgia.evangelho;
+    }
+    hs = Array.isArray(data.homilias) ? data.homilias : FALLBACK;
+    statusEl.textContent = '✓ Dados carregados de homilias.json';
+  } catch(err) {
+    hs = JSON.parse(JSON.stringify(FALLBACK));
+    statusEl.textContent = 'Modo offline/reserva (usando lista padrão)';
+  }
+  applyState();
+  rf();
+  buscarTexto('');
+}
+
+function rf(){
+  const l = cf === 'all' ? hs : hs.filter(x => x.pl === cf);
+  document.getElementById('feed').innerHTML = l.length ? l.map(h => `
+  <article class="card">
+    <div class="ch">
+      <div class="pi"><div class="av">${h.i}</div><div><div class="pn">${h.p}</div><div class="pm">${h.c}</div></div></div>
+      <button class="fbtn ${h.fw?'on':''}" onclick="tf(${h.id})">${h.fw?'✓ Seguindo':'+ Seguir'}</button>
+    </div>
+    <div class="th" onclick="playVideo(${h.id}, this)">
+      ${h.thumb?`<img src="${h.thumb}" alt="${h.p}">`:''}
+      <span class="ptag">${h.fl}</span>
+      <div class="play">▶</div>
+      <span style="font-size:12px">Toque para assistir aqui</span>
+      <span class="dtag">${h.d}</span>
+    </div>
+    <div class="cb">
+      <div class="title">${h.ti}</div>
+      <div class="ver"><span>✓ Vídeo verificado</span><span>Player oficial YouTube</span></div>
+      <a class="obtn" href="${h.url}" target="_blank" rel="noopener">Abrir na fonte original ↗</a>
+    </div>
+    <div class="acts">
+      <button class="abtn bam ${h.lk?'on':''}" onclick="ta(${h.id})"><span class="em">🙏</span><span>Amém (${h.am})</span></button>
+      <button class="abtn bin" onclick="si(${h.id})"><span class="em">🤲</span><span>Intercessão (${h.it})</span></button>
+      <button class="abtn bme" onclick="om()"><span class="em">✝️</span><span>Misericórdia</span></button>
+    </div>
+  </article>`).join('') : '<div class="box"><p>Nenhuma homilia encontrada para este filtro ainda.</p></div>';
+  rfl();
+}
+
+function buscarTexto(q){
+  const termo = (q || '').trim().toLowerCase();
+  const box = document.getElementById('search-results');
+  if(!termo){
+    box.innerHTML = '<div class="box"><strong>🔎 Pesquisa rápida</strong><p>Digite o nome de um padre, comunidade ou tema para filtrar os cards carregados.</p></div>';
+    return;
+  }
+  const found = hs.filter(h => (h.p + ' ' + h.ti + ' ' + h.c).toLowerCase().includes(termo));
+  box.innerHTML = found.length ? found.map(h => `
+    <div class="box" style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+      <div><strong style="color:var(--p)">${h.p}</strong><p style="margin-top:2px">${h.ti}</p></div>
+      <a class="fbtn on" style="text-decoration:none" href="${h.url}" target="_blank" rel="noopener">Abrir</a>
+    </div>`).join('') : '<div class="box"><p>Nenhum resultado encontrado para "' + termo + '".</p></div>';
+}
+
+function rfl(){
+  const f = hs.filter(x => x.fw);
+  document.getElementById('flist').innerHTML = f.length ? f.map(h => `<div class="box" style="display:flex;justify-content:space-between;align-items:center"><div><strong style="color:var(--p)">${h.p}</strong><p style="margin-top:2px">${h.c}</p></div><button class="fbtn on" onclick="tf(${h.id})">Seguindo</button></div>`).join('') : '<div class="box"><p>Você ainda não segue nenhum canal.</p></div>';
+}
+
+function ta(id){const h=hs.find(x=>x.id===id);h.lk=h.lk?0:1;h.am+=h.lk?1:-1;saveState();rf();if(h.lk)msg('🙏 Amém registrado!');}
+
+async function si(id){
+  const h = hs.find(x => x.id === id);
+  if(!h) return;
+  const texto = `${h.ti} — ${h.p}\nAssista direto: ${h.url}\nVeja todas as homilias de hoje no Homilia Hoje: ${APP_URL}`;
+  if(navigator.share){
+    try {
+      await navigator.share({ title: `${h.p} • Homilia Hoje`, text: texto });
+      h.it++; saveState(); rf();
+      msg('🤲 Obrigado por interceder e compartilhar!');
+      return;
+    } catch(e){
+      if(e && e.name === 'AbortError') return;
+    }
+  }
+  try {
+    await navigator.clipboard.writeText(texto);
+    h.it++; saveState(); rf();
+    msg('📋 Texto com os 2 links copiado! Agora é só colar.');
+  } catch(e){
+    window.prompt('Copie e compartilhe esta homilia:', texto);
+  }
+}
+
+function tf(id){const h=hs.find(x=>x.id===id);h.fw=h.fw?0:1;saveState();rf();msg(h.fw?'Agora você segue '+h.p:'Deixou de seguir '+h.p);}
+function flt(t,el){cf=t;document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));el.classList.add('active');rf();}
+function sw(t){document.querySelectorAll('.tab').forEach(v=>v.classList.remove('active'));document.getElementById('tab-'+t).classList.add('active');document.querySelectorAll('.ni').forEach(b=>b.classList.toggle('active',b.dataset.t===t));}
+function om(){document.getElementById('mm').classList.add('open');}
+function cm(){document.getElementById('mm').classList.remove('open');}
+function sr(){document.getElementById('rt').value='';document.querySelectorAll('#mm input').forEach(c=>c.checked=false);cm();msg('✝️ Relato enviado para verificação manual.');}
+function msg(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2600);}
+
+init();
+</script>
+</body>
+</html>
