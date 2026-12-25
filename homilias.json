@@ -1,11 +1,11 @@
 {
   "liturgia": {
-    "data": "24/12/2026",
+    "data": "25/12/2026",
     "tempo": "Branco",
-    "titulo": "Natal do Senhor (Missa da Noite)",
+    "titulo": "Natal de Nosso Senhor Jesus Cristo, Solenidade",
     "versiculo": "\"O Poderoso fez em mim maravilhas, e Santo é o seu nome.\"",
-    "evangelho": "Evangelho: Lc 2, 1-14",
-    "frase": "\"Aconteceu que naqueles dias, César Augusto publicou um decreto, ordenando o recenseamento de toda a terra.\""
+    "evangelho": "Evangelho: Jo 1, 1-18",
+    "frase": "\"No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus.\""
   },
   "homilias": [
     {
@@ -32,13 +32,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Deus visitou e libertou seu povo | (Lucas 1, 67-79) #2934 | Meditação da Palavra",
+      "ti": "A Palavra era Deus | (João 1, 1-18) #2935 | Meditação da Palavra",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/P6va4oo4fV8",
-      "thumb": "https://img.youtube.com/vi/P6va4oo4fV8/hqdefault.jpg"
+      "url": "https://youtu.be/QDeotflyHSE",
+      "thumb": "https://img.youtube.com/vi/QDeotflyHSE/hqdefault.jpg"
     },
     {
       "id": 3,
@@ -48,13 +48,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Irmã Maria Raquel | Vem, Menino Deus! (Lc 1,67-79) Palavra de Deus | 24/12",
+      "ti": "Irmã Maria Raquel | Feliz Natal (Jo 1,1-18) Palavra de Deus | 25/12",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/snEs2_pyRF8",
-      "thumb": "https://img.youtube.com/vi/snEs2_pyRF8/hqdefault.jpg"
+      "url": "https://youtu.be/YbchALp2eFY",
+      "thumb": "https://img.youtube.com/vi/YbchALp2eFY/hqdefault.jpg"
     }
   ]
 }
