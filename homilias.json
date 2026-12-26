@@ -1,11 +1,11 @@
 {
   "liturgia": {
-    "data": "25/12/2026",
-    "tempo": "Branco",
-    "titulo": "Natal de Nosso Senhor Jesus Cristo, Solenidade",
+    "data": "26/12/2026",
+    "tempo": "Vermelho",
+    "titulo": "Santo Estêvão, protomártir, Festa",
     "versiculo": "\"O Poderoso fez em mim maravilhas, e Santo é o seu nome.\"",
-    "evangelho": "Evangelho: Jo 1, 1-18",
-    "frase": "\"No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus.\""
+    "evangelho": "Evangelho: Mt 10, 17-22",
+    "frase": "\"Naquele tempo, disse Jesus aos seus apóstolos: 17“Cuidado com os homens, porque eles vos entregarão aos tri....\""
   },
   "homilias": [
     {
@@ -16,13 +16,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Homilia Diária | Sexta-feira - Natal de Nosso Senhor Jesus Cristo -  (Lc 2,1-14)",
+      "ti": "Homilia Diária | Sábado - Santo Estêvão, protomártir -  (Mt 10,17-22)",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 1,
-      "url": "https://youtu.be/l0eJtFFjQHA",
-      "thumb": "https://img.youtube.com/vi/l0eJtFFjQHA/hqdefault.jpg"
+      "url": "https://youtu.be/H4eA2kuZh7s",
+      "thumb": "https://img.youtube.com/vi/H4eA2kuZh7s/hqdefault.jpg"
     },
     {
       "id": 2,
@@ -32,13 +32,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "A Palavra era Deus | (João 1, 1-18) #2935 | Meditação da Palavra",
+      "ti": "Muitos começam, mas poucos chegam ao fim | (Mateus 10, 17-22) #2936 | Meditação da Palavra",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/QDeotflyHSE",
-      "thumb": "https://img.youtube.com/vi/QDeotflyHSE/hqdefault.jpg"
+      "url": "https://youtu.be/2lgkY6kLII4",
+      "thumb": "https://img.youtube.com/vi/2lgkY6kLII4/hqdefault.jpg"
     },
     {
       "id": 3,
@@ -48,13 +48,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Irmã Maria Raquel | Feliz Natal (Jo 1,1-18) Palavra de Deus | 25/12",
+      "ti": "Irmã Maria Raquel | O amor jamais passará (Mt 10,17-22) Palavra de Deus | 26/12",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/YbchALp2eFY",
-      "thumb": "https://img.youtube.com/vi/YbchALp2eFY/hqdefault.jpg"
+      "url": "https://youtu.be/DoTHO2eQ5Iw",
+      "thumb": "https://img.youtube.com/vi/DoTHO2eQ5Iw/hqdefault.jpg"
     }
   ]
 }
