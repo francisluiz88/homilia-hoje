@@ -1,11 +1,11 @@
 {
   "liturgia": {
-    "data": "26/12/2026",
-    "tempo": "Vermelho",
-    "titulo": "Santo Estêvão, protomártir, Festa",
+    "data": "27/12/2026",
+    "tempo": "Branco",
+    "titulo": "Sagrada Família de Jesus, Maria e José, Festa",
     "versiculo": "\"O Poderoso fez em mim maravilhas, e Santo é o seu nome.\"",
-    "evangelho": "Evangelho: Mt 10, 17-22",
-    "frase": "\"Naquele tempo, disse Jesus aos seus apóstolos: 17“Cuidado com os homens, porque eles vos entregarão aos tri....\""
+    "evangelho": "Evangelho: Lc 2, 22-40 (mais longo)",
+    "frase": "\"22Quando se completaram os dias para a purificação da mãe e do filho, conforme a lei de Moisés, Maria e Jos....\""
   },
   "homilias": [
     {
@@ -16,13 +16,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Homilia Diária | Sábado - Santo Estêvão, protomártir -  (Mt 10,17-22)",
+      "ti": "Homilia Diária | Domingo - Sagrada Família -  (Lc 2,22-40)",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 1,
-      "url": "https://youtu.be/H4eA2kuZh7s",
-      "thumb": "https://img.youtube.com/vi/H4eA2kuZh7s/hqdefault.jpg"
+      "url": "https://youtu.be/4l_5W6Rp04I",
+      "thumb": "https://img.youtube.com/vi/4l_5W6Rp04I/hqdefault.jpg"
     },
     {
       "id": 2,
@@ -32,13 +32,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Muitos começam, mas poucos chegam ao fim | (Mateus 10, 17-22) #2936 | Meditação da Palavra",
+      "ti": "Luz das nações | (Lucas 2, 22-40) #2937 | Meditação da Palavra",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/2lgkY6kLII4",
-      "thumb": "https://img.youtube.com/vi/2lgkY6kLII4/hqdefault.jpg"
+      "url": "https://youtu.be/DW-DF5MrSpI",
+      "thumb": "https://img.youtube.com/vi/DW-DF5MrSpI/hqdefault.jpg"
     },
     {
       "id": 3,
@@ -48,13 +48,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Irmã Maria Raquel | O amor jamais passará (Mt 10,17-22) Palavra de Deus | 26/12",
+      "ti": "Irmã Maria Raquel | Vale a pena esperar (Lc 2,22-40) Palavra de Deus | 27/12",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/DoTHO2eQ5Iw",
-      "thumb": "https://img.youtube.com/vi/DoTHO2eQ5Iw/hqdefault.jpg"
+      "url": "https://youtu.be/aM0AeBM1lrM",
+      "thumb": "https://img.youtube.com/vi/aM0AeBM1lrM/hqdefault.jpg"
     }
   ]
 }
