@@ -1,11 +1,11 @@
 {
   "liturgia": {
-    "data": "27/12/2026",
-    "tempo": "Branco",
-    "titulo": "Sagrada Família de Jesus, Maria e José, Festa",
+    "data": "28/12/2026",
+    "tempo": "Vermelho",
+    "titulo": "Os Santos Inocentes, mártires, Festa",
     "versiculo": "\"O Poderoso fez em mim maravilhas, e Santo é o seu nome.\"",
-    "evangelho": "Evangelho: Lc 2, 22-40 (mais longo)",
-    "frase": "\"22Quando se completaram os dias para a purificação da mãe e do filho, conforme a lei de Moisés, Maria e Jos....\""
+    "evangelho": "Evangelho: Mt 2, 13-18",
+    "frase": "\"13Depois que os magos partiram, o Anjo do Senhor apareceu em sonho a José e lhe disse: “Levanta-te, pega o....\""
   },
   "homilias": [
     {
@@ -16,13 +16,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Homilia Diária | Domingo - Sagrada Família -  (Lc 2,22-40)",
+      "ti": "Homilia Diária | Segunda-feira - 4º Dia na Oitava de Natal -  (Mt 2,13-18)",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 1,
-      "url": "https://youtu.be/4l_5W6Rp04I",
-      "thumb": "https://img.youtube.com/vi/4l_5W6Rp04I/hqdefault.jpg"
+      "url": "https://youtu.be/MUdFcVofg28",
+      "thumb": "https://img.youtube.com/vi/MUdFcVofg28/hqdefault.jpg"
     },
     {
       "id": 2,
@@ -32,13 +32,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Luz das nações | (Lucas 2, 22-40) #2937 | Meditação da Palavra",
+      "ti": "Até Cristo fugiu | (Mateus 2, 13-18) #2938 | Meditação da Palavra",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/DW-DF5MrSpI",
-      "thumb": "https://img.youtube.com/vi/DW-DF5MrSpI/hqdefault.jpg"
+      "url": "https://youtu.be/xXhGA4xl4JI",
+      "thumb": "https://img.youtube.com/vi/xXhGA4xl4JI/hqdefault.jpg"
     },
     {
       "id": 3,
@@ -48,13 +48,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Irmã Maria Raquel | Vale a pena esperar (Lc 2,22-40) Palavra de Deus | 27/12",
+      "ti": "Irmã Maria Raquel | A vida está ameaçada (Mt 2,13-18) Palavra de Deus | 28/12",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/aM0AeBM1lrM",
-      "thumb": "https://img.youtube.com/vi/aM0AeBM1lrM/hqdefault.jpg"
+      "url": "https://youtu.be/sNCdxiHj7ss",
+      "thumb": "https://img.youtube.com/vi/sNCdxiHj7ss/hqdefault.jpg"
     }
   ]
 }
