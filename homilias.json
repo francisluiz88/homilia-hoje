@@ -1,11 +1,11 @@
 {
   "liturgia": {
-    "data": "28/12/2026",
-    "tempo": "Vermelho",
-    "titulo": "Os Santos Inocentes, mártires, Festa",
+    "data": "29/12/2026",
+    "tempo": "Branco",
+    "titulo": "5º Dia na Oitava de Natal",
     "versiculo": "\"O Poderoso fez em mim maravilhas, e Santo é o seu nome.\"",
-    "evangelho": "Evangelho: Mt 2, 13-18",
-    "frase": "\"13Depois que os magos partiram, o Anjo do Senhor apareceu em sonho a José e lhe disse: “Levanta-te, pega o....\""
+    "evangelho": "Evangelho: Lc 2,22-35",
+    "frase": "\"22Quando se completaram os dias para a purificação da mãe e do filho, conforme a lei de Moisés, Maria e Jos....\""
   },
   "homilias": [
     {
@@ -16,13 +16,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Homilia Diária | Segunda-feira - 4º Dia na Oitava de Natal -  (Mt 2,13-18)",
+      "ti": "Homilia Diária | Terça-feira - 5º Dia na Oitava de Natal -  (Lc 2,22-35)",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 1,
-      "url": "https://youtu.be/MUdFcVofg28",
-      "thumb": "https://img.youtube.com/vi/MUdFcVofg28/hqdefault.jpg"
+      "url": "https://youtu.be/-XsChNyJ4JQ",
+      "thumb": "https://img.youtube.com/vi/-XsChNyJ4JQ/hqdefault.jpg"
     },
     {
       "id": 2,
@@ -32,13 +32,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Até Cristo fugiu | (Mateus 2, 13-18) #2938 | Meditação da Palavra",
+      "ti": "Simeão, o homem que não temia morrer | (Lucas 2, 22-35) #2939 | Meditação da Palavra",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/xXhGA4xl4JI",
-      "thumb": "https://img.youtube.com/vi/xXhGA4xl4JI/hqdefault.jpg"
+      "url": "https://youtu.be/WjxF9mTEG48",
+      "thumb": "https://img.youtube.com/vi/WjxF9mTEG48/hqdefault.jpg"
     },
     {
       "id": 3,
@@ -48,13 +48,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Irmã Maria Raquel | A vida está ameaçada (Mt 2,13-18) Palavra de Deus | 28/12",
+      "ti": "Irmã Maria Raquel | Venha para a luz (Lc 2,22-35) Palavra de Deus | 29/12",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/sNCdxiHj7ss",
-      "thumb": "https://img.youtube.com/vi/sNCdxiHj7ss/hqdefault.jpg"
+      "url": "https://youtu.be/PKZuGYih3DU",
+      "thumb": "https://img.youtube.com/vi/PKZuGYih3DU/hqdefault.jpg"
     }
   ]
 }
