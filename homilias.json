@@ -1,11 +1,11 @@
 {
   "liturgia": {
-    "data": "29/12/2026",
+    "data": "30/12/2026",
     "tempo": "Branco",
-    "titulo": "5º Dia na Oitava de Natal",
+    "titulo": "6º Dia na Oitava de Natal",
     "versiculo": "\"O Poderoso fez em mim maravilhas, e Santo é o seu nome.\"",
-    "evangelho": "Evangelho: Lc 2,22-35",
-    "frase": "\"22Quando se completaram os dias para a purificação da mãe e do filho, conforme a lei de Moisés, Maria e Jos....\""
+    "evangelho": "Evangelho: Lc 2, 36-40",
+    "frase": "\"Naquele tempo, 36havia também uma profetisa, chamada Ana, filha de Fanuel, da tribo de Aser.\""
   },
   "homilias": [
     {
@@ -16,13 +16,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Homilia Diária | Terça-feira - 5º Dia na Oitava de Natal -  (Lc 2,22-35)",
+      "ti": "Homilia Diária | Quarta-feira - 6º Dia na Oitava de Natal -  (Lc 2,22-35)",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 1,
-      "url": "https://youtu.be/-XsChNyJ4JQ",
-      "thumb": "https://img.youtube.com/vi/-XsChNyJ4JQ/hqdefault.jpg"
+      "url": "https://youtu.be/gCxzjVqq2JE",
+      "thumb": "https://img.youtube.com/vi/gCxzjVqq2JE/hqdefault.jpg"
     },
     {
       "id": 2,
@@ -32,13 +32,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Simeão, o homem que não temia morrer | (Lucas 2, 22-35) #2939 | Meditação da Palavra",
+      "ti": "Os anciãos que viram a salvação | (Lucas 2, 36-40) #2940 | Meditação da Palavra",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/WjxF9mTEG48",
-      "thumb": "https://img.youtube.com/vi/WjxF9mTEG48/hqdefault.jpg"
+      "url": "https://youtu.be/ttBa1FVBmEY",
+      "thumb": "https://img.youtube.com/vi/ttBa1FVBmEY/hqdefault.jpg"
     },
     {
       "id": 3,
@@ -48,13 +48,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Irmã Maria Raquel | Venha para a luz (Lc 2,22-35) Palavra de Deus | 29/12",
+      "ti": "Irmã Maria Raquel | Você ainda pode ser feliz (Lc 2,36-40) Palavra de Deus | 30/12",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/PKZuGYih3DU",
-      "thumb": "https://img.youtube.com/vi/PKZuGYih3DU/hqdefault.jpg"
+      "url": "https://youtu.be/3aopIrBRuzw",
+      "thumb": "https://img.youtube.com/vi/3aopIrBRuzw/hqdefault.jpg"
     }
   ]
 }
