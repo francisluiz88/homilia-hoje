@@ -200,7 +200,7 @@ function applyState(){
 async function init(){
   const statusEl = document.getElementById('status-msg');
   try {
-    const res = await fetch('homilias.json?t=' + Date.now());
+    const res = await fetch('https://raw.githubusercontent.com/francisluiz88/homilia-hoje/main/homilias.json?t=' + Date.now());
     if(!res.ok) throw new Error('HTTP ' + res.status);
     const data = await res.json();
     if(data.liturgia){
@@ -211,7 +211,7 @@ async function init(){
       document.getElementById('lit-ev').textContent = '📖 Evangelho: ' + data.liturgia.evangelho;
     }
     hs = Array.isArray(data.homilias) ? data.homilias : FALLBACK;
-    statusEl.textContent = '✓ Dados carregados de homilias.json';
+    statusEl.textContent = '✓ Homilias atualizadas automaticamente';
   } catch(err) {
     hs = JSON.parse(JSON.stringify(FALLBACK));
     statusEl.textContent = 'Modo offline/reserva (usando lista padrão)';
