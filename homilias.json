@@ -1,11 +1,11 @@
 {
   "liturgia": {
-    "data": "30/12/2026",
+    "data": "31/12/2026",
     "tempo": "Branco",
-    "titulo": "6º Dia na Oitava de Natal",
+    "titulo": "7º Dia na Oitava de Natal",
     "versiculo": "\"O Poderoso fez em mim maravilhas, e Santo é o seu nome.\"",
-    "evangelho": "Evangelho: Lc 2, 36-40",
-    "frase": "\"Naquele tempo, 36havia também uma profetisa, chamada Ana, filha de Fanuel, da tribo de Aser.\""
+    "evangelho": "Evangelho: Jo 1, 1-18",
+    "frase": "\"1No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus.\""
   },
   "homilias": [
     {
@@ -16,13 +16,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Homilia Diária | Quarta-feira - 6º Dia na Oitava de Natal -  (Lc 2,22-35)",
+      "ti": "Homilia Diária | Quinta-feira - 7º Dia na Oitava de Natal -  (Jo 1,1-18)",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 1,
-      "url": "https://youtu.be/gCxzjVqq2JE",
-      "thumb": "https://img.youtube.com/vi/gCxzjVqq2JE/hqdefault.jpg"
+      "url": "https://youtu.be/X10rgdxyFyk",
+      "thumb": "https://img.youtube.com/vi/X10rgdxyFyk/hqdefault.jpg"
     },
     {
       "id": 2,
@@ -32,13 +32,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Os anciãos que viram a salvação | (Lucas 2, 36-40) #2940 | Meditação da Palavra",
+      "ti": "O deus deste mundo nos cega | (João 1, 1-18) #2941 | Meditação da Palavra",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/ttBa1FVBmEY",
-      "thumb": "https://img.youtube.com/vi/ttBa1FVBmEY/hqdefault.jpg"
+      "url": "https://youtu.be/qhckAp3Pz14",
+      "thumb": "https://img.youtube.com/vi/qhckAp3Pz14/hqdefault.jpg"
     },
     {
       "id": 3,
@@ -48,13 +48,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Irmã Maria Raquel | Você ainda pode ser feliz (Lc 2,36-40) Palavra de Deus | 30/12",
+      "ti": "Irmã Maria Raquel | Você já agradeceu? (IJo 2,18-21) Palavra de Deus | 31/12",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/3aopIrBRuzw",
-      "thumb": "https://img.youtube.com/vi/3aopIrBRuzw/hqdefault.jpg"
+      "url": "https://youtu.be/vuu0nWzY-v4",
+      "thumb": "https://img.youtube.com/vi/vuu0nWzY-v4/hqdefault.jpg"
     }
   ]
 }
