@@ -1,11 +1,11 @@
 {
   "liturgia": {
-    "data": "31/12/2026",
+    "data": "01/01/2027",
     "tempo": "Branco",
-    "titulo": "7º Dia na Oitava de Natal",
+    "titulo": "Santa Maria, Mãe de Deus, Solenidade",
     "versiculo": "\"O Poderoso fez em mim maravilhas, e Santo é o seu nome.\"",
-    "evangelho": "Evangelho: Jo 1, 1-18",
-    "frase": "\"1No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus.\""
+    "evangelho": "Evangelho: Lc 2, 16-21",
+    "frase": "\"Naquele tempo, 16os pastores foram às pressas a Belém e encontraram Maria e José, e o recém-nascido deitado....\""
   },
   "homilias": [
     {
@@ -16,13 +16,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Homilia Diária | Quinta-feira - 7º Dia na Oitava de Natal -  (Jo 1,1-18)",
+      "ti": "Homilia Diária | Sexta-feira - Santa Maria, Mãe de Deus, Solenidade -  (Lc 2,16-21)",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 1,
-      "url": "https://youtu.be/X10rgdxyFyk",
-      "thumb": "https://img.youtube.com/vi/X10rgdxyFyk/hqdefault.jpg"
+      "url": "https://youtu.be/kv_5OFlz4zY",
+      "thumb": "https://img.youtube.com/vi/kv_5OFlz4zY/hqdefault.jpg"
     },
     {
       "id": 2,
@@ -32,13 +32,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "O deus deste mundo nos cega | (João 1, 1-18) #2941 | Meditação da Palavra",
+      "ti": "O poder do nome de Jesus | (Lucas 2, 16-21) #2942 | Meditação da Palavra",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/qhckAp3Pz14",
-      "thumb": "https://img.youtube.com/vi/qhckAp3Pz14/hqdefault.jpg"
+      "url": "https://youtu.be/yqmSI6fquvk",
+      "thumb": "https://img.youtube.com/vi/yqmSI6fquvk/hqdefault.jpg"
     },
     {
       "id": 3,
@@ -48,13 +48,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Irmã Maria Raquel | Você já agradeceu? (IJo 2,18-21) Palavra de Deus | 31/12",
+      "ti": "Irmã Maria Raquel | Santa Mãe de Deus, rogai por nós! (Lc 2,16-21) Palavra de Deus | 01/01",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/vuu0nWzY-v4",
-      "thumb": "https://img.youtube.com/vi/vuu0nWzY-v4/hqdefault.jpg"
+      "url": "https://youtu.be/KnQQUy154JY",
+      "thumb": "https://img.youtube.com/vi/KnQQUy154JY/hqdefault.jpg"
     }
   ]
 }
