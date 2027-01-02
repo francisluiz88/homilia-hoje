@@ -1,11 +1,11 @@
 {
   "liturgia": {
-    "data": "01/01/2027",
+    "data": "02/01/2027",
     "tempo": "Branco",
-    "titulo": "Santa Maria, Mãe de Deus, Solenidade",
+    "titulo": "Santos Basílio Magno e Gregório Nazianzeno, bispos e doutores da Igreja, Memória",
     "versiculo": "\"O Poderoso fez em mim maravilhas, e Santo é o seu nome.\"",
-    "evangelho": "Evangelho: Lc 2, 16-21",
-    "frase": "\"Naquele tempo, 16os pastores foram às pressas a Belém e encontraram Maria e José, e o recém-nascido deitado....\""
+    "evangelho": "Evangelho: Jo 1, 19-28",
+    "frase": "\"19Este foi o testemunho de João quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar:....\""
   },
   "homilias": [
     {
@@ -16,13 +16,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Homilia Diária | Sexta-feira - Santa Maria, Mãe de Deus, Solenidade -  (Lc 2,16-21)",
+      "ti": "Homilia Diária | Sábado - Tempo do Natal antes da Epifania -  (Jo 1,19-28)",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 1,
-      "url": "https://youtu.be/kv_5OFlz4zY",
-      "thumb": "https://img.youtube.com/vi/kv_5OFlz4zY/hqdefault.jpg"
+      "url": "https://youtu.be/vKiPYv2eWdY",
+      "thumb": "https://img.youtube.com/vi/vKiPYv2eWdY/hqdefault.jpg"
     },
     {
       "id": 2,
@@ -32,13 +32,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "O poder do nome de Jesus | (Lucas 2, 16-21) #2942 | Meditação da Palavra",
+      "ti": "A voz de Deus chama os que estão afastados | (João 1, 19-28) #2943 | Meditação da Palavra",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/yqmSI6fquvk",
-      "thumb": "https://img.youtube.com/vi/yqmSI6fquvk/hqdefault.jpg"
+      "url": "https://youtu.be/5HCTqC5Js-E",
+      "thumb": "https://img.youtube.com/vi/5HCTqC5Js-E/hqdefault.jpg"
     },
     {
       "id": 3,
@@ -48,13 +48,13 @@
       "pl": "youtube",
       "fl": "YouTube • Vídeo",
       "d": "Vídeo",
-      "ti": "Irmã Maria Raquel | Santa Mãe de Deus, rogai por nós! (Lc 2,16-21) Palavra de Deus | 01/01",
+      "ti": "Irmã Maria Raquel | Como este ano pode ser melhor (Jo 1,19-28) Palavra de Deus | 02/01",
       "am": 0,
       "lk": 0,
       "it": 0,
       "fw": 0,
-      "url": "https://youtu.be/KnQQUy154JY",
-      "thumb": "https://img.youtube.com/vi/KnQQUy154JY/hqdefault.jpg"
+      "url": "https://youtu.be/zVnogz4ptVY",
+      "thumb": "https://img.youtube.com/vi/zVnogz4ptVY/hqdefault.jpg"
     }
   ]
 }
